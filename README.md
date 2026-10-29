@@ -71,7 +71,12 @@ Figure scripts (`20`–`23b`, `43`, `44`, `51`, `52`, `86`, `92`) can be run dir
 
 ## Citation
 
-If you use this code, please cite the manuscript (citation to be updated upon publication). The repository will be archived on Zenodo with a DOI upon acceptance.
+If you use this code, please cite the manuscript (citation to be updated upon publication). This repository is permanently archived on Zenodo:
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23778393.svg)](https://doi.org/10.5281/zenodo.23778393)
+
+- Concept DOI (all versions): `10.5281/zenodo.23778393`
+- This release (v1.0.1): `10.5281/zenodo.23778516`
 
 ## License
 

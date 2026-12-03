@@ -108,8 +108,10 @@ cat("event time (raw, labelled months): range",
     "| censor range",
     sprintf("%.2f", min(sth[is_event == FALSE]$t_cens, na.rm = TRUE)), "-",
     sprintf("%.2f", max(sth[is_event == FALSE]$t_cens, na.rm = TRUE)), "\n")
-# 事件时间呈小数（0.36-<30），实为"年"被误标为 months；统一换算为月
-sth[, time_months := fcase(is_event, t_event * 12, default = t_cens)]
+# v1.1.0 correction: the GEO field is "time to bcr (months)" and its decimal
+# values match the scale of "total follow up (months)" exactly, so event and
+# censoring times are both used as deposited (no unit conversion).
+sth[, time_months := fcase(is_event, t_event, default = t_cens)]
 sth[, event_i := as.integer(is_event)]
 sth <- sth[!is.na(time_months) & time_months > 0]
 cat("after cleaning: n =", nrow(sth), ", events =", sum(sth$event_i),

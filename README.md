@@ -12,6 +12,17 @@ All analyses are secondary analyses of public, de-identified datasets. No wet-la
 2. **Zero-parameter transportable classifier** — a fixed-weight four-gene epithelial panel scored as the mean of within-cohort z-scores, benchmarked under an identical protocol against logistic regression, LASSO, random forest and radial-SVM across Affymetrix → Illumina → RNA-seq transfers, with paired DeLong tests, calibration and decision-curve analysis at every step.
 3. **Established-tool deconvolution check** — MCP-counter and EPIC applied as published to bound the composition argument (Fig S5, Tables S21–S22).
 
+## What's new in v1.1.0
+
+Corrections applied during manuscript revision (see CHANGELOG.md for details):
+
+1. **Discovery-cohort BCR Cox re-run with the diagnostic four-gene panel** (T52; the earlier T34 used a different, exploratory panel and has been removed).
+2. **Stockholm survival times used as deposited (months)** for both event and censoring times; `82_external_validation.R` patched, results in T53 (HR 0.83, 95% CI 0.49–1.42, P = 0.50).
+3. **Fig. S5 rebuilt as a genuine loess smoothing** of the observed labels (T54); the earlier curve was generated from logistic-fit parameters and mislabelled.
+4. **New: 2×2 confusion matrices** at the pre-specified zero-parameter threshold (T55, T56; Cambridge sensitivity 78.4% / specificity 97.3%).
+5. **New: STARD-style participant/sample flow diagram** (FigS6; T57 counts).
+6. Graphical abstract and Fig. 6 regenerated with corrected labelling.
+
 ## Repository layout
 
 ```
@@ -60,6 +71,8 @@ GEO expression matrices are downloaded manually from the accessions above into t
 | 8. External RNA-seq validation | `103a`, `103b` | TCGA-PRAD fetch; GSE104131 + TCGA panel validation, PFS |
 | 9. Deconvolution | `106` | MCP-counter + EPIC on three bulk cohorts |
 | 10. Supplementary figures | `92` | Figures S1–S2 |
+| 11. v4 statistical corrections | `113`, `114`, `116`, `117`, `123` | Corrected Cox runs, genuine loess Fig S5, graphical abstract, confusion matrices |
+| 12. v4 reporting assets | `124`, `125`, `126`, `127` | STARD flow diagram, supplementary PDF rebuild, Table S22, STARD/TRIPOD+AI checklists |
 
 Figure scripts (`20`–`23b`, `43`, `44`, `51`, `52`, `86`, `92`) can be run directly from `results/tables/`.
 
@@ -76,7 +89,8 @@ If you use this code, please cite the manuscript (citation to be updated upon pu
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23778393.svg)](https://doi.org/10.5281/zenodo.23778393)
 
 - Concept DOI (all versions): `10.5281/zenodo.23778393`
-- This release (v1.0.1): `10.5281/zenodo.23778516`
+- Release v1.0.1: `10.5281/zenodo.23778516`
+- Release v1.1.0: version DOI to be minted on Zenodo upload (concept DOI above covers all versions)
 
 ## License
 

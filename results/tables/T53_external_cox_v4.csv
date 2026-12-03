@@ -1,0 +1,5 @@
+cohort,model,n,events,HR,lo,hi,p
+"GSE70770 (Stockholm, raw months)",panel (univariable),92,45,0.8311898919725,0.487783018527217,1.41636057483765,0.497
+"GSE70770 (Stockholm, raw months)",panel + PSA + Gleason,92,45,0.843678604951826,0.50394139557428,1.41245310408032,0.518
+"GSE70770 (Stockholm, raw months)",clinical only (PSA + Gleason),92,45,,,,1.19e-06
+"GSE70770 (Stockholm, raw months)",panel added to PSA + Gleason (LRT),92,45,,,,0.519

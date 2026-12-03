@@ -1,0 +1,8 @@
+stage,n_samples,detail
+"Discovery cohort (GSE46602, laser-microdissected)",50,36 tumours / 14 benign; 704 DEGs
+"Internal validation 1 (GSE69223, paired fresh-frozen)",30,15 tumour-benign pairs; 76-gene consensus; panel frozen
+"Internal validation 2 (GSE55945, FFPE)",21,13 tumours / 8 benign
+Single-cell atlas (GSE141445),13,"36,424 cells after QC"
+Spatial transcriptomics (GSE245388),4,873 spots over 4 unique sections
+External diagnostic (GSE70770 Cambridge),199,125 tumours / 74 benign; AUC 0.943; confusion matrix Table S22
+External prognostic (GSE70770 Stockholm),92,45 biochemical-recurrence events; exploratory Cox
